@@ -116,9 +116,10 @@ Secure URL shortening app with user and admin dashboards.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ReddysaiJ&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="49%" />
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" width="49%" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ReddysaiJ&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ReddysaiJ&theme=dark&hide_border=false" alt="streak" />
 
@@ -128,11 +129,11 @@ Secure URL shortening app with user and admin dashboards.
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoob.dev/Reddysai03?theme=dark&ext=heatmap)](https://leetcode.com/u/Reddysai03)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Reddysai03?theme=dark&ext=contest)](https://leetcode.com/u/Reddysai03)
 
 </div>
 
-- LeetCode Knight (top 5%), peak **1990**, 900+ problems solved
+- LeetCode Knight (top 3%), peak **2112**, 1,100+ problems solved
 - Smart Interviews: Global Rank **206 / 61,375** (top 1%)
 
 ## 🎖️ Certifications
