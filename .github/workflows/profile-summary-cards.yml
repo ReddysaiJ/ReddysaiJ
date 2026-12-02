@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Generate cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
@@ -23,10 +23,15 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           AUTO_PUSH: false
 
+      - name: Keep only the github_dark theme
+        run: |
+          cd profile-summary-card-output
+          find . -mindepth 1 -maxdepth 1 -type d ! -name github_dark -exec rm -rf {} +
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output
+          git add -A profile-summary-card-output
           git commit -m "Update profile summary cards" || echo "No changes"
           git push
