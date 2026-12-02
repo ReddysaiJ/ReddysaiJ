@@ -116,12 +116,21 @@ Secure URL shortening app with user and admin dashboards.
 
 <div align="center">
 
-<img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="49%" />
-<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" width="49%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
+  <img src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub Stats" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <img src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Most Commit Language" width="49%">
+</picture>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ReddysaiJ&theme=dark&hide_border=false" alt="streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ReddysaiJ&theme=dark&hide_border=false">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ReddysaiJ&theme=default&hide_border=false" alt="streak">
+</picture>
 
 </div>
 
@@ -129,7 +138,12 @@ Secure URL shortening app with user and admin dashboards.
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Reddysai03?theme=dark&ext=contest)](https://leetcode.com/u/Reddysai03)
+<a href="https://leetcode.com/u/Reddysai03">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Reddysai03?theme=dark&ext=contest">
+    <img src="https://leetcard.jacoblin.cool/Reddysai03?theme=light&ext=contest" alt="LeetCode Stats">
+  </picture>
+</a>
 
 </div>
 
